@@ -1,7 +1,7 @@
 # btc-race-24h
 
 [![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
-[![owner](https://img.shields.io/badge/owner-Nughair-blue)](https://github.com/Nughair/btc-race-24h)
+[![owner](https://img.shields.io/badge/owner-Nughair-blue)](https://github.com/Nughair/btc-race-24h-20261201)
 [![competition](https://img.shields.io/badge/competition-btc--race--24h--20261201--1800-green)](https://make.fun/bounty/btc-race-24h-20261201-1800)
 
 A trading bot for the make.fun competition
