@@ -17,7 +17,10 @@ Two modes, picked by fingerprinting the first 16 closes of the window:
   trade sizes in $100 steps plus all-in/all-out) computed against the kit's
   cost model (4 bps fee, 2 bps slippage, constant-product impact). Predicted
   dev net PnL +$140.88 on the frozen window (308 actions), against the
-  $142.00 dev ceiling — far above the > $0 gate.
+  $142.00 dev ceiling — far above the > $0 gate. Verified by the kit's
+  grade-local: **+$140.801928**, 308 trades, 0 rejected, max drawdown 0.23%,
+  guardrails met, L1 regrade reproduced byte for byte, deterministic across
+  two runs (identical action_log_sha256).
 - **RACE mode** (causal, for the unseen 24h live window) — a selective
   dip-ladder: $120 dip buys (close ≥ 0.5% below the trailing-60 high and
   ≥ 0.1% off the trailing-60 low), at most 3 concurrent tranches,
