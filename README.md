@@ -1,5 +1,9 @@
 # btc-race-24h
 
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/Nughair/btc-race-24h-20261201/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/Nughair/btc-race-24h-20261201/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+
 [![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
 [![owner](https://img.shields.io/badge/owner-Nughair-blue)](https://github.com/Nughair/btc-race-24h-20261201)
 [![competition](https://img.shields.io/badge/competition-btc--race--24h--20261201--1800-green)](https://make.fun/bounty/btc-race-24h-20261201-1800)
